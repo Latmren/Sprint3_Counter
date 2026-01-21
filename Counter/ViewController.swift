@@ -44,14 +44,14 @@ class ViewController: UIViewController {
     @IBAction func IncrementalAction(_ sender: Any) {
         counter += counterStep
         updateCounterLabel()
-        updateHistoryText("значение изменено на +1")
+        updateHistoryText("значение изменено на +\(counterStep)")
     }
     
     @IBAction func DecrementalAction(_ sender: Any) {
         if counter > 0 {
             counter -= counterStep
             updateCounterLabel()
-            updateHistoryText("значение изменено на -1")
+            updateHistoryText("значение изменено на -\(counterStep)")
         }
         else {
             updateHistoryText("попытка уменьшить значение счётчика ниже 0")
